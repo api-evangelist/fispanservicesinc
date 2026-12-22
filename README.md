@@ -1,4 +1,4 @@
-# FISPAN
+# Fispanservicesinc
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,28 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FISPAN provides embedded banking solutions that integrate banks directly into ERP and accounting software, enabling automated accounts payable, vendor payments, expense reimbursements, positive pay, and cash management. Founded in 2016 by Lisa Shields, the platform connects businesses with major banks such as BMO, J.P. Morgan, and Wells Fargo, offering a seamless, secure banking experience within enterprise financial workflows.
+Fispan provides embedded banking solutions that connect banks and businesses to ERP and accounting software. Its products include accounts payable, vendor payments, employee reimbursements, positive pay, remittance emails, accounts receivable automation, cash management, balances and transactions, book transfers, and bank feeds. The service is offered to banks, businesses, and consultants for streamlined financial operations within existing ERP platforms.
 
-**Areas:** Accounts Payable · Accounts Receivable · Cash Management · Bank Feeds · ERP Banking · Embedded Banking · Fintech Integration
+**Areas:** Embedded Banking · Accounts Payable · Cash Management · Bank Feeds · ERP Integration · Fintech · Payments · Banking Solutions
 
-## FISPAN on APIs.io
+## Fispanservicesinc on APIs.io
 
-Everything profiled for FISPAN is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fispanservicesinc/](https://apis.io/providers/fispanservicesinc/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [FISPAN API](https://apis.io/apis/fispanservicesinc/fispan-api/) — Embedded banking API suite as described on the provider site.
-
-### Published properties
-
-Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Security (2)
-
-Authentication, trust centre, and vulnerability disclosure.
-
-- [FISPAN Domain Security](https://apis.io/security/fispanservicesinc/fispanservicesinc-domain-security/)
-- [FISPAN Trust Center](https://apis.io/security/fispanservicesinc/fispanservicesinc-trust-center/)
+Everything profiled for Fispanservicesinc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fispanservicesinc/](https://apis.io/providers/fispanservicesinc/)** — or go straight to one of the APIs or properties below.
 
 ## Where to find this API
 
@@ -102,18 +87,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.3** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.3 |
+| Discoverability | 26.8 |
 | Contract quality | 0.0 |
-| Contract governance | 16.4 |
-| Operational transparency | 4.8 |
-| Developer ergonomics | 19.0 |
-| Access clarity | 29.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,7 +129,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 14.2** — Banking & Open Finance
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fispanservicesinc/](https://apis.io/providers/fispanservicesinc/).
 
@@ -152,7 +137,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FISPAN: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fispanservicesinc: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
